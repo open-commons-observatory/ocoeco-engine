@@ -3,7 +3,7 @@ name = "oco"
 version = "0.1.0"
 edition = "2021"
 description = "The Open Commons Observatory's face: its website, rendered from the data ocoeco gathers"
-license = "MIT OR Apache-2.0"
+license = "0BSD"
 
 [dependencies]
 fluent-bundle = "0.15"
